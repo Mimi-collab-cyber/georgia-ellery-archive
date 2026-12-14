@@ -1,0 +1,38 @@
+[
+  {
+    "id": "guardian-2025",
+    "year": 2025,
+    "publisher": "The Guardian",
+    "title": "On my radar: Georgia Ellery’s cultural highlights",
+    "url": "https://www.theguardian.com/culture/2025/mar/16/on-my-radar-georgia-ellery-black-country-new-road-jockstrap-cultural-highlights",
+    "note": "Reading lead: cultural recommendations and influences.",
+    "status": "Pending verification"
+  },
+  {
+    "id": "creative-independent",
+    "year": 2024,
+    "publisher": "The Creative Independent",
+    "title": "On finding inspiration in other people",
+    "url": "https://thecreativeindependent.com/people/musician-georgia-ellery-jockstrap-on-finding-inspiration-in-other-people/",
+    "note": "Reading lead: inspiration, collaboration and creative practice.",
+    "status": "Pending verification"
+  },
+  {
+    "id": "another-acker",
+    "year": 2023,
+    "publisher": "AnOther",
+    "title": "Georgia Ellery on the provocative legacy of Kathy Acker",
+    "url": "https://www.anothermag.com/design-living/14817/jockstrap-georgia-ellery-bait-kathy-acker-black-country-new-road",
+    "note": "Reading lead: literature, Kathy Acker and artistic influences.",
+    "status": "Pending verification"
+  },
+  {
+    "id": "steenz",
+    "year": "Date pending",
+    "publisher": "Steenz",
+    "title": "Teenage years and music recommendations",
+    "url": "https://steenz.jp/53424/",
+    "note": "Research lead based on a reader-supplied translated excerpt mentioning Cocteau Twins, Talk Talk, Frank Ocean, Saya Gray and Lana Del Rey. Original source and wording need checking.",
+    "status": "Pending verification"
+  }
+]
