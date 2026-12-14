@@ -3,40 +3,62 @@
     "title": "Heaven or Las Vegas",
     "artist": "Cocteau Twins",
     "year": 1990,
-    "note": "The supplied translation describes discovering it in her twenties and recommending it for low moods or romance.",
     "source_id": "steenz",
-    "status": "Pending verification"
+    "status": "verified",
+    "id": "heaven",
+    "artist_id": "cocteau",
+    "type": "album",
+    "catalog": "https://cocteautwins.com/heaven-or-las-vegas.html",
+    "aliases": [
+      "Heaven to Las Vegas"
+    ]
   },
   {
     "title": "Laughing Stock",
     "artist": "Talk Talk",
     "year": 1991,
-    "note": "Named in the supplied translated interview excerpt.",
     "source_id": "steenz",
-    "status": "Pending verification"
+    "status": "verified",
+    "id": "laughing-stock",
+    "artist_id": "talk-talk",
+    "type": "album",
+    "catalog": "https://music.apple.com/us/album/laughing-stock/1444218854",
+    "aliases": []
   },
   {
     "title": "Blonde",
     "artist": "Frank Ocean",
     "year": 2016,
-    "note": "Mentioned as a favourite in the supplied translation.",
     "source_id": "steenz",
-    "status": "Pending verification"
+    "status": "verified",
+    "id": "blonde",
+    "artist_id": "frank",
+    "type": "album",
+    "catalog": "https://music.apple.com/us/album/blonde/1146195596",
+    "aliases": []
   },
   {
     "title": "19 MASTERS",
     "artist": "Saya Gray",
     "year": 2022,
-    "note": "Praised for its artistry in the supplied translation.",
     "source_id": "steenz",
-    "status": "Pending verification"
+    "status": "verified",
+    "id": "masters",
+    "artist_id": "saya",
+    "type": "album",
+    "catalog": "https://sayagray.bandcamp.com/album/19-masters",
+    "aliases": []
   },
   {
     "title": "Norman Fucking Rockwell!",
     "artist": "Lana Del Rey",
     "year": 2019,
-    "note": "Recommended in the supplied translation.",
     "source_id": "steenz",
-    "status": "Pending verification"
+    "status": "verified",
+    "id": "norman",
+    "artist_id": "lana",
+    "type": "album",
+    "catalog": "https://music.apple.com/us/album/norman-f-g-rockwell/1474669063",
+    "aliases": []
   }
 ]
