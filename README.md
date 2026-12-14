@@ -18,11 +18,11 @@ Verify primary sources before treating leads as facts. Use original summaries an
 ## Deployment
 In repository Settings → Pages, choose Deploy from a branch, main, / (root), then Save.
 
-## Vol. 02 · 0.2.0-rc.1
+## Vol. 02 · 0.2.1
 
 [审查与路线图](docs/ROADMAP.md) · [编辑手册](docs/EDITORIAL.md) · [研究队列](docs/RESEARCH.md) · [版本记录](CHANGELOG.md)
 
-The existing IDs and section anchors still work. Open #the-city for a two-source reading path, #steenz for the original reading list or #laughing-stock for its record page. Article titles stay in the original language. Switch languages in either the header or the reader.
+The existing IDs and section anchors still work. Open #the-city for a two-source reading path, #steenz for the original reading list or #laughing-stock for its record page. All reader-facing text is in English. The source language filter describes the linked publication. Translated titles are identified in the reader.
 
 - data/notes.json stores individual observations with speaker, source ID, locator and linked entity IDs.
 - data/entities.json holds canonical names, aliases and types. The listening room contributes five additional entities from data/albums.json.
@@ -42,4 +42,4 @@ python scripts/check.py --links
 
 The preview command produces a standalone archive-preview.html for offline review. Keep that generated copy out of source control. HTTP checks cover publication, catalogue and supporting evidence URLs. They flag redirects and transient errors for manual review and fail on 404/410. Dynamic Spotify searches are separate listening aids. A successful request cannot verify the meaning of the article.
 
-For each change, check search with Laughing Stock, Saya Grey and 第七封印. Select Japanese and 2023 together. Confirm that the record detail still opens Steenz when the interview list excludes it. Test both languages, Back, Escape, mobile widths and a fresh #the-city link before release. Recheck the public Pages URL after merging.
+For each change, check search with Laughing Stock, Saya Grey and The Seventh Seal. Select Japanese and 2023 together. Confirm that the record detail still opens Steenz when the interview list excludes it. Test translated titles, Back, Escape, mobile widths and a fresh #the-city link before release. Recheck the public Pages URL after merging.

@@ -31,14 +31,6 @@ def strings(row, *keys):
         require(isinstance(value, str) and value.strip(), f'{row.get("id")}: missing {key}')
 
 
-def bilingual(row, field):
-    value = row.get(field)
-    require(isinstance(value, dict), f'{row["id"]}: missing {field}')
-    for lang in ('zh', 'en'):
-        require(isinstance(value.get(lang), str) and value[lang].strip(),
-                f'{row["id"]}: missing {field}.{lang}')
-
-
 def validate(data):
     html = (ROOT / 'index.html').read_text(encoding='utf8')
     ids = set(re.findall(r' id="([^"]+)"', html)) | {'title'}
@@ -69,7 +61,7 @@ def validate(data):
         require(s['format'] in ('column', 'interview'), key)
         published = date.fromisoformat(s['date'])
         require(published.year == s['year'] and published <= date.fromisoformat(s['checked']), key)
-        bilingual(s, 'summary')
+        strings(s, 'summary')
         require(s['url'] not in urls, f'Duplicate publication {key}')
         add_url(s['url'])
     entities = {x['id']: x for x in data['entities'] + data['albums']}
@@ -83,8 +75,7 @@ def validate(data):
         key = n['id']
         strings(n, 'voice', 'relation', 'source_id')
         require(n['source_id'] in sources and n['relation'] in RELATIONS, key)
-        for field in ('locator', 'text'):
-            bilingual(n, field)
+        strings(n, 'locator', 'text')
         links = n['entity_ids']
         require(isinstance(links, list) and links and len(links) == len(set(links))
                 and set(links) <= entities.keys(), f'{key}: bad entity reference')

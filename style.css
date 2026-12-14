@@ -17,16 +17,14 @@ header a:hover, .row:hover h3,.event:hover span{text-decoration:underline}
 .brand{font:bold 17px var(--mono);gap:9px;letter-spacing:-.04em}
 .seal{display:inline-block;width:29px;aspect-ratio:1;border-radius:50%;background:repeating-conic-gradient(var(--wine) 0deg 8deg,transparent 8deg 15deg);position:relative}
 .seal:after{content:"";position:absolute;inset:31%;border-radius:50%;background:var(--wine)}
-#lang{border:1px solid;padding:4px 13px;border-radius:30px;font-size:13px}
 .hero{display:grid;grid-template-columns:54% 46%;padding:clamp(36px,4vw,62px) 0;align-items:center;border-bottom:2px solid}
 .meta,figcaption,.bar,.year,.number,footer{font:12px/1.45 var(--mono);letter-spacing:.065em;text-transform:uppercase}
 .meta,.year,.number{color:var(--wine);font-weight:bold}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--wine)}
-h1,h2,h3{font-family:"Times New Roman",Georgia,"Noto Serif CJK SC",serif;font-weight:400;margin:0;line-height:1.04}
+h1,h2,h3{font-family:"Times New Roman",Georgia,serif;font-weight:400;margin:0;line-height:1.04}
 h1{font-size:clamp(78px,10.9vw,154px);letter-spacing:-.079em;line-height:.83;margin:clamp(36px,3vw,50px) 0 30px}
 h1 em{letter-spacing:-.075em}h1 span{color:var(--wine)}
 h2{font-size:clamp(40px,5vw,76px);letter-spacing:-.055em}
-:lang(zh) h2{font-size:clamp(34px,4vw,56px);letter-spacing:-.04em;line-height:1.24}
 h3{line-height:1.17;font-size:clamp(23px,2.2vw,34px);letter-spacing:-.025em}
 .intro{font-size:clamp(16px,1.35vw,20px);max-width:95%;margin:0 0 26px}
 .actions{font-size:14px;gap:25px}
@@ -66,7 +64,7 @@ select{padding:10px 12px;border:1px solid}.tools select{border:0;border-left:1px
 .event .year{font-size:18px;min-width:60px}.event span{max-width:840px}
 .tags{flex-wrap:wrap;gap:8px}
 .tags a{border:1px solid var(--line);padding:5px 10px;font-size:14px}
-.tags a:hover,.tags a:focus-visible,#lang:hover,.graph a:hover{background:var(--lime);color:var(--ink)}
+.tags a:hover,.tags a:focus-visible,.graph a:hover{background:var(--lime);color:var(--ink)}
 sup{color:var(--wine);margin-left:6px}
 footer{border:0;flex-wrap:wrap}
 dialog{width:min(810px,96vw);max-width:96vw;max-height:92dvh;background:var(--paper);color:inherit;border:1px solid;padding:0;overscroll-behavior:contain}
@@ -108,5 +106,4 @@ body:has(dialog[open]){overflow:hidden}
   .meta{font-size:11px}.graph a,.hub{font-size:13px}.graph{grid-template-columns:33% 51%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-#read-lang{font-size:14px}
 summary{cursor:pointer}

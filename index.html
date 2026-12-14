@@ -3,32 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An independent fan-curated archive of Georgia Ellery’s public creative work. Interviews, records and source notes in English and Chinese.">
+  <meta name="description" content="An independent fan-curated archive of Georgia Ellery’s public creative work. Interviews, records and source notes in English.">
   <title>What's It All About? — Georgia Ellery Archive</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=0.2.1">
+  <script src="script.js?v=0.2.1" defer></script>
 </head>
 <body id="home">
 <header>
   <a class="brand" href="#home"><span class="seal" aria-hidden="true"></span>GE / ARCHIVE</a>
   <nav aria-label="Archive">
-    <a href="#interviews" data-i="Interviews|采访"></a>
-    <a href="#listening" data-i="Listening room|听音室"></a>
-    <a href="#timeline" data-i="Timeline|时间轴"></a>
-    <a href="#index" data-i="Connections|关系图"></a>
-    <a href="#about" data-i="About|关于"></a>
+    <a href="#interviews">Interviews</a>
+    <a href="#listening">Listening room</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#index">Connections</a>
+    <a href="#about">About</a>
   </nav>
-  <button id="lang">中文</button>
 </header>
 <main>
   <section class="hero">
     <div class="cover">
-      <div class="meta"><span class="dot"></span> <span data-i="Independent archive|非官方艺术档案"></span> &nbsp; / &nbsp; VOL. 02</div>
+      <div class="meta"><span class="dot"></span> <span>Independent archive</span> &nbsp; / &nbsp; VOL. 02</div>
       <h1>What’s it<br><em>all about<span>?</span></em></h1>
-      <p class="intro"><b>Georgia Ellery</b> <span data-i="— music, words, art &amp; everything in between.|的音乐、文字、艺术，以及它们之间的一切。"></span></p>
+      <p class="intro"><b>Georgia Ellery</b> <span>— music, words, art &amp; everything in between.</span></p>
       <div class="actions">
-        <a class="cta" href="#interviews" data-i="Explore the archive ↓|进入档案 ↓"></a>
-        <button id="random" disabled data-i="⤨  Surprise me|⤨  随机探索"></button>
+        <a class="cta" href="#interviews">Explore the archive ↓</a>
+        <button id="random" disabled>⤨  Surprise me</button>
       </div>
     </div>
     <figure class="ornament">
@@ -48,45 +47,45 @@
             <text x="343" y="329" text-anchor="middle" font-family="monospace" font-size="24" letter-spacing="2" font-weight="bold" fill="#171616">GEORGIA ELLERY</text>
           </g>
         </svg>
-        <figcaption><span>FIG. 01 &nbsp; / &nbsp; THE CITY</span><span data-i="Two interviews ↗|两次访谈 ↗"></span></figcaption>
+        <figcaption><span>FIG. 01 &nbsp; / &nbsp; THE CITY</span><span>Two interviews ↗</span></figcaption>
       </a>
     </figure>
   </section>
   <div id="status" role="alert" hidden></div>
   <section id="interviews" class="block">
-    <div class="heading"><h2 data-i="Interviews|采访与专栏"></h2><span class="meta" id="count" aria-live="polite"></span></div>
+    <div class="heading"><h2>Interviews</h2><span class="meta" id="count" aria-live="polite"></span></div>
     <div class="tools">
       <label class="search"><span aria-hidden="true"></span><input type="search" id="search" autocomplete="off"></label>
-      <select id="year"></select><select id="language"></select><button id="clear" data-i="Reset|重置"></button>
+      <select id="year"></select><select id="language"></select><button id="clear">Reset</button>
     </div>
     <div id="interview-list" class="entries"></div>
   </section>
   <section id="listening" class="block">
     <div class="meta">02 &nbsp; / &nbsp; SIDE B</div>
-    <h2 data-i="The listening room|听音室"></h2>
-    <p data-i="Five records from the last question in Steenz. Choose a sleeve to read the story behind it.|Steenz 最后一问里的五张唱片。点开任一张，读她为什么提起它。"></p>
+    <h2>The listening room</h2>
+    <p>Five records from the last question in Steenz. Choose a sleeve to read the story behind it.</p>
     <div id="album-list" class="album-grid"></div>
   </section>
   <section id="timeline" class="block">
     <div class="meta">03 &nbsp; / &nbsp; CHRONOLOGY</div>
-    <div class="heading"><h2 data-i="Timeline|时间轴"></h2><select id="clock"></select></div>
+    <div class="heading"><h2>Timeline</h2><select id="clock"></select></div>
     <div id="events"></div>
   </section>
   <section id="index" class="block">
     <div class="meta">04 &nbsp; / &nbsp; CROSS-REFERENCES</div>
-    <div class="heading"><h2 data-i="Connections|关系图"></h2><select id="kind"></select></div>
-    <p data-i="Pick a name to trace its connections through the articles. Numbers count notes.|点击名字，沿着笔记里的连线探索。数字是相关笔记数。"></p>
+    <div class="heading"><h2>Connections</h2><select id="kind"></select></div>
+    <p>Pick a name to trace its connections through the articles. Numbers count notes.</p>
     <div id="entities"></div>
   </section>
   <section id="about" class="block">
     <div class="meta">05 &nbsp; / &nbsp; COLOPHON</div>
-    <h2 data-i="About this archive|关于档案馆"></h2>
-    <p data-i="An independent fan project with no affiliation to Georgia Ellery, Jockstrap or Black Country, New Road. This selection documents public creative work. It is a work in progress.|这是乐迷独立策划的非官方项目，与 Georgia Ellery、Jockstrap 和 Black Country, New Road 没有隶属关系。我们只记录公开的艺术创作，选编仍在继续。"></p>
-    <p data-i="These bilingual notes are paraphrases. Each links to the publication and gives a reading cue. Images and interviews belong to their rights holders. The graphic studies here are original.|中英文笔记均为转述，每条都附有原文入口和阅读定位。图像与采访版权归各权利人所有。本站的图形为原创。"></p>
+    <h2>About this archive</h2>
+    <p>An independent fan project with no affiliation to Georgia Ellery, Jockstrap or Black Country, New Road. This selection documents public creative work. It is a work in progress.</p>
+    <p>These notes are paraphrases. Each links to the publication and gives a reading cue. Images and interviews belong to their rights holders. The graphic studies here are original.</p>
   </section>
 </main>
-<footer>WHAT’S IT ALL ABOUT? / VOL. 02 <a href="#home" data-i="Back to top ↑|回顶部 ↑"></a><a href="https://github.com/Mimi-collab-cyber/georgia-ellery-archive" data-i="Source code ↗|源代码 ↗"></a></footer>
-<dialog aria-labelledby="title"><div class="bar"><button id="prev">←</button><button id="read-lang">中文</button><button id="close">✕</button></div><div id="detail"></div></dialog>
-<noscript>Please enable JavaScript to browse the archive entries. 请启用 JavaScript 浏览档案。</noscript>
+<footer>WHAT’S IT ALL ABOUT? / VOL. 02 <a href="#home">Back to top ↑</a><a href="https://github.com/Mimi-collab-cyber/georgia-ellery-archive">Source code ↗</a></footer>
+<dialog aria-labelledby="title"><div class="bar"><button id="prev">←</button><span>GE / ARCHIVE</span><button id="close">✕</button></div><div id="detail"></div></dialog>
+<noscript>Please enable JavaScript to browse the archive entries.</noscript>
 </body>
 </html>

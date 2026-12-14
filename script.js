@@ -13,21 +13,17 @@ function link(label, url, cls) {
   if (/^#[a-z0-9-]+$/.test(url) || /^https:\/\//.test(url)) a.href = url;
   return a;
 }
-let lang = 'en';
-try { if (localStorage.getItem('ge-lang') === 'zh') lang = 'zh'; } catch {}
-const t = (en, zh) => lang === 'en' ? en : zh;
-const tr = s => t(...s.split('|'));
 const labels = {
-  artist:'Artist|艺术家', album:'Album|专辑', track:'Song|歌曲', ep:'EP|EP', book:'Book|书籍',
-  art:'Art|美术', film:'Film|电影', place:'Stage & school|舞台与学校', fashion:'Fashion|时尚',
-  instrument:'Instrument|乐器', series:'TV & podcasts|剧集与播客', pick:'Selection|选荐',
-  production:'Production|制作', comparison:'Comparison|联想', credit:'Credits|署名',
-  influence:'Influences|灵感', live:'Live|现场', collaboration:'Collaboration|合作',
-  writing:'Writing|写作', history:'History|历程', interview:'Interview|采访', column:'Column|专栏',
-  en:'English|英语', ja:'Japanese|日语', zh:'Chinese|中文', fr:'French|法语', es:'Spanish|西语'
+  artist:'Artist', album:'Album', track:'Song', ep:'EP', book:'Book',
+  art:'Art', film:'Film', place:'Stage & school', fashion:'Fashion',
+  instrument:'Instrument', series:'TV & podcasts', pick:'Selection',
+  production:'Production', comparison:'Comparison', credit:'Credits',
+  influence:'Influences', live:'Live', collaboration:'Collaboration',
+  writing:'Writing', history:'History', interview:'Interview', column:'Column',
+  en:'English', ja:'Japanese', zh:'Chinese', fr:'French', es:'Spanish'
 };
-const label = key => tr(labels[key] || key);
-const norm = s => s.normalize('NFKC').toLowerCase().replace(/[’'.,，、!?？!\s-]/gu, '');
+const label = key => labels[key] || key;
+const norm = s => s.normalize('NFKC').toLowerCase().replace(/[’'.,!?\s-]/gu, '');
 const uniq = list => [...new Set(list)];
 let sources = [], records = [], items = [], notes = [], failed = [];
 const byId = new Map(), related = new Map(), keywords = new Map();
@@ -61,16 +57,15 @@ function renderInterviews() {
   const filtered = sources.filter(s => (!year || String(s.year) === year)
     && (!language || language === s.language) && (!q || keywords.get(s.id).some(k => k.includes(q))));
   interviews.replaceChildren();
-  $('#count').textContent = t(filtered.length+' of '+sources.length+' sources', '显示 '+filtered.length+' 篇，共 '+sources.length+' 篇');
-  if (!filtered.length) interviews.append(node('p',t('No matches. Try a different title or reset the filters.','没有匹配项。换个关键词，或重置筛选。')));
+  $('#count').textContent = filtered.length+' of '+sources.length+' sources';
+  if (!filtered.length) interviews.append(node('p','No matches. Try a different title or reset the filters.'));
   for (const s of filtered) {
     const row = link(undefined,'#'+s.id,'row');
     const stamp = node('div',undefined,'stamp');
     stamp.append(node('span',s.date,'year'),node('strong',s.publisher),node('small',label(s.language)+' / '+label(s.format)));
     const blurb = node('div',undefined,'blurb');
-    const title = node('h3',s.title.split('。Interview for')[0]);
-    title.lang = s.language;
-    blurb.append(title,node('p',s.summary[lang]));
+    const title = node('h3',s.title);
+    blurb.append(title,node('p',s.summary));
     row.append(stamp,blurb,node('span','↗','arrow'));
     interviews.append(row);
   }
@@ -96,7 +91,7 @@ function renderTimeline() {
   const rows = publication ? [...sources].reverse() : notes.filter(n=>n.event_year).sort((a,b)=>a.event_year-b.event_year);
   for (const x of rows) {
     const a = link(undefined,'#'+x.id,'event');
-    a.append(node('strong',x.event_year || x.year,'year'),node('span',publication ? x.publisher+' — '+x.summary[lang] : x.text[lang]),node('b','↗','arrow'));
+    a.append(node('strong',x.event_year || x.year,'year'),node('span',publication ? x.publisher+' — '+x.summary : x.text),node('b','↗','arrow'));
     events.append(a);
   }
 }
@@ -118,12 +113,12 @@ function renderIndex() {
 function noteCard(n, insideSource=false) {
   const s = byId.get(n.source_id);
   const card = node('article');
-  const voice = n.voice === 'editorial' ? t('Editorial','媒体说明') : n.voice;
-  card.append(link(label(n.relation)+' / '+voice,'#'+n.id,'meta'),node('p',n.text[lang]),tags(n.entity_ids));
-  card.append(node('span',n.locator[lang],'locator'));
+  const voice = n.voice === 'editorial' ? 'Editorial' : n.voice;
+  card.append(link(label(n.relation)+' / '+voice,'#'+n.id,'meta'),node('p',n.text),tags(n.entity_ids));
+  card.append(node('span',n.locator,'locator'));
   card.append(link(s.publisher+' ↗',s.url,'source'));
-  if (!insideSource) card.append(link(t('Read entry','阅读档案')+' →','#'+s.id,'source'));
-  if (n.reference) card.append(link(t('Further source','补充来源')+' ↗',n.reference,'source'));
+  if (!insideSource) card.append(link('Read entry →','#'+s.id,'source'));
+  if (n.reference) card.append(link('Further source ↗',n.reference,'source'));
   return card;
 }
 function graph(x, bundle) {
@@ -163,25 +158,24 @@ function showDetail(x) {
   const title = node('h2',x.text ? label(x.relation) : nameOf(x));
   title.id = 'title';
   if (x.publisher) {
-    title.lang=x.language;
     detail.append(node('span',x.date+' / '+x.publisher+' / '+label(x.language),'meta'),title,
-      node('p',x.author+' · '+label(x.format)),node('p',x.summary[lang]),
-      link(t('Original article ↗','打开原文 ↗'),x.url,'source'),
-      node('small',t('Checked ','核对于 ')+x.checked),
-      node('h3',t('Reading notes','阅读笔记')+' / '+bundle.length));
+      node('p',x.author+' · '+label(x.format)+(x.language==='en' ? '' : ' · Title translated from '+label(x.language))),node('p',x.summary),
+      link('Original article ↗',x.url,'source'),
+      node('small','Checked '+x.checked),
+      node('h3','Reading notes'+' / '+bundle.length));
     for (const n of bundle) detail.append(noteCard(n,true));
   } else if (x.text) {
     detail.append(node('span',sourceName(byId.get(x.source_id)),'meta'),title,noteCard(x));
   } else {
     detail.append(node('span',label(x.type),'meta'),title);
     if (x.artist_id) detail.append(link(x.artist+' · '+x.year,'#'+x.artist_id),node('br'),
-      link(t('Catalogue ↗','唱片目录 ↗'),x.catalog,'source'),
-      link(t('Find on Spotify ↗','在 Spotify 搜索 ↗'),'https://open.spotify.com/search/'+encodeURIComponent(x.artist+' '+x.title),'source'));
+      link('Catalogue ↗',x.catalog,'source'),
+      link('Find on Spotify ↗','https://open.spotify.com/search/'+encodeURIComponent(x.artist+' '+x.title),'source'));
     if (bundle.length) {
-      detail.append(node('p',t('Lines connect sources and names in the same notes.','连线指向原刊和同一条笔记中出现的名字。')));
+      detail.append(node('p','Lines connect sources and names in the same notes.'));
       const group = node('details'), size = uniq(bundle.flatMap(n=>n.entity_ids.concat(n.source_id))).length - 1;
       group.open = size <= 9;
-      group.append(node('summary',t('Connections','关联')+' / '+size),graph(x,bundle));
+      group.append(node('summary','Connections'+' / '+size),graph(x,bundle));
       detail.append(group);
     }
     for (const n of bundle) detail.append(noteCard(n));
@@ -244,40 +238,30 @@ dialog.addEventListener('click',e=>{
 });
 $('#close').onclick=closeEntry;
 $('#prev').onclick=()=>history.back();
-function translate() {
-  document.documentElement.lang=lang;
-  document.querySelectorAll('[data-i]').forEach(el=>el.textContent=tr(el.dataset.i));
-  $('#read-lang').textContent=$('#lang').textContent=t('中文','EN');
-  $('#prev').setAttribute('aria-label',t('Previous entry','返回上条'));
-  $('#close').setAttribute('aria-label',t('Close','关闭'));
-  search.placeholder=t('Search names, works, interviews…','搜索人名、作品、采访…');
-  search.setAttribute('aria-label',t('Search interviews and related works','搜索采访与相关作品'));
-  const allYears=t('All years','全部年份'), allLanguages=t('All languages','全部语种'), allTypes=t('All types','全部类型');
+function renderArchive() {
+  $('#prev').setAttribute('aria-label','Previous entry');
+  $('#close').setAttribute('aria-label','Close');
+  search.placeholder='Search names, works, interviews…';
+  search.setAttribute('aria-label','Search interviews and related works');
+  const allYears='All years', allLanguages='Source language', allTypes='All types';
   options('#year',allYears,[['',allYears],...uniq(sources.map(s=>String(s.year))).map(y=>[y,y])]);
   options('#language',allLanguages,[['',allLanguages],...uniq(sources.map(s=>s.language)).map(l=>[l,label(l)])]);
-  options('#clock',t('Timeline type','时间轴类型'),[['event',t('Creative work','艺术生涯')],['pub',t('Publications','资料发表')]]);
+  options('#clock','Timeline type',[['event','Creative work'],['pub','Publications']]);
   options('#kind',allTypes,[['',allTypes],...uniq(items.map(x=>x.type)).sort().map(k=>[k,label(k)])]);
   $('#status').hidden=!failed.length;
-  $('#status').textContent=t('Some files could not load. Refresh to retry. ','部分资料无法加载，请刷新重试。')+failed.join(', ');
+  $('#status').textContent='Some files could not load. Refresh to retry. '+failed.join(', ');
   renderInterviews();renderAlbums();renderTimeline();renderIndex();
-  if (dialog.open) route();
 }
-$('#read-lang').onclick=$('#lang').onclick=()=>{
-  lang=t('zh','en');
-  try {localStorage.setItem('ge-lang',lang);} catch {}
-  translate();
-};
 search.oninput=$('#year').onchange=$('#language').onchange=renderInterviews;
 $('#kind').onchange=renderIndex;
 $('#clock').onchange=renderTimeline;
 $('#clear').onclick=()=>{search.value=$('#language').value=$('#year').value='';renderInterviews();search.focus();};
 $('#random').onclick=()=>openEntry(notes[Math.floor(Math.random()*notes.length)].id);
 async function load() {
-  translate();
   const files=['interviews','albums','entities','notes'];
   const results=await Promise.allSettled(files.map(async name=>{
     if (window.archiveData) return window.archiveData[name];
-    const response=await fetch('data/'+name+'.json');
+    const response=await fetch('data/'+name+'.json?v=0.2.1');
     if (!response.ok) throw Error(name);
     const rows=await response.json();
     if (!Array.isArray(rows)) throw Error(name);
@@ -300,23 +284,23 @@ async function load() {
     }
   }
   for (const s of sources) {
-    const words=['Georgia Ellery','乔治亚·埃勒里','ジョージア・エラリー',s.title,s.publisher,s.author,s.date,...Object.values(s.summary)];
+    const words=['Georgia Ellery',s.title,s.publisher,s.author,s.date,s.summary];
     for (const note of forId(s.id)) {
-      words.push(note.voice,...Object.values(note.text),...Object.values(note.locator),...labels[note.relation].split('|'));
+      words.push(note.voice,note.text,note.locator,label(note.relation));
       for (const id of note.entity_ids) {
         const entry=byId.get(id);
-        if (entry) words.push(nameOf(entry),...(entry.aliases || []),...(labels[entry.type] || entry.type).split('|'));
+        if (entry) words.push(nameOf(entry),...(entry.aliases || []),label(entry.type));
       }
     }
     keywords.set(s.id,words.map(norm));
   }
   $('#random').disabled=!notes.length;
   depth=history.state?.depth||0;
-  translate();
+  renderArchive();
   route(true);
 }
 load().catch(error=>{
   console.error(error);
   $('#status').hidden=false;
-  $('#status').textContent=t('Unable to read archive. Please refresh.','资料格式有误，请刷新再试。');
+  $('#status').textContent='Unable to read archive. Please refresh.';
 });

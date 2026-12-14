@@ -42,8 +42,7 @@
     "name": "Black Country, New Road",
     "aliases": [
       "BCNR",
-      "BC, NR",
-      "ブラック・カントリー・ニューロード"
+      "BC, NR"
     ],
     "type": "artist"
   },
@@ -80,9 +79,7 @@
   {
     "id": "acker",
     "name": "Kathy Acker",
-    "aliases": [
-      "凯西·阿克"
-    ],
+    "aliases": [],
     "type": "artist"
   },
   {
@@ -112,9 +109,7 @@
   {
     "id": "madonna",
     "name": "Madonna",
-    "aliases": [
-      "麦当娜"
-    ],
+    "aliases": [],
     "type": "artist"
   },
   {
@@ -152,17 +147,13 @@
   {
     "id": "munch",
     "name": "Edvard Munch",
-    "aliases": [
-      "蒙克"
-    ],
+    "aliases": [],
     "type": "artist"
   },
   {
     "id": "bergman",
     "name": "Ingmar Bergman",
-    "aliases": [
-      "伯格曼"
-    ],
+    "aliases": [],
     "type": "artist"
   },
   {
@@ -180,9 +171,7 @@
   {
     "id": "beatles",
     "name": "The Beatles",
-    "aliases": [
-      "披头士"
-    ],
+    "aliases": [],
     "type": "artist"
   },
   {
@@ -292,9 +281,7 @@
   {
     "id": "seal",
     "name": "The Seventh Seal",
-    "aliases": [
-      "第七封印"
-    ],
+    "aliases": [],
     "type": "film"
   },
   {
@@ -382,9 +369,7 @@
   {
     "id": "destroy",
     "name": "I May Destroy You",
-    "aliases": [
-      "我可以毁掉你"
-    ],
+    "aliases": [],
     "type": "series"
   },
   {
@@ -396,9 +381,7 @@
   {
     "id": "violin",
     "name": "Violin",
-    "aliases": [
-      "小提琴"
-    ],
+    "aliases": [],
     "type": "instrument"
   }
 ]

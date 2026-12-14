@@ -15,9 +15,9 @@ class Integrity(unittest.TestCase):
         self.data['notes'][0]['id'] = self.data['entities'][0]['id']
         self.assertRaisesRegex(ValueError, 'Duplicate', validate, self.data)
 
-    def test_missing_translation(self):
-        self.data['notes'][0]['locator']['zh'] = ' '
-        self.assertRaisesRegex(ValueError, 'locator.zh', validate, self.data)
+    def test_missing_locator(self):
+        self.data['notes'][0]['locator'] = ' '
+        self.assertRaisesRegex(ValueError, 'locator', validate, self.data)
 
     def test_broken_reference(self):
         self.data['notes'][0]['entity_ids'].append('missing')
