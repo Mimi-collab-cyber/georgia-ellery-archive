@@ -1,0 +1,875 @@
+[
+  {
+    "id": "first-song",
+    "source_id": "quietus-2018",
+    "entity_ids": [
+      "jockstrap",
+      "taylor"
+    ],
+    "voice": "editorial",
+    "relation": "history",
+    "locator": {
+      "en": "How did they meet?",
+      "zh": "相识段，搜 August 2017"
+    },
+    "text": {
+      "en": "Doran dates Ellery’s first Jockstrap song to August 2017. She and Taylor Skye began working together the next month.",
+      "zh": "据 Doran 记述，Ellery 在 2017 年 8 月写下第一首 Jockstrap 的歌，次月开始与 Taylor Skye 合作。"
+    },
+    "event_year": 2017
+  },
+  {
+    "id": "first-gig",
+    "source_id": "quietus-2018",
+    "entity_ids": [
+      "jockstrap",
+      "taylor",
+      "lewis"
+    ],
+    "voice": "editorial",
+    "relation": "live",
+    "locator": {
+      "en": "First gig, March",
+      "zh": "搜 first gig"
+    },
+    "text": {
+      "en": "At the first show in March 2018, Ellery sang and played violin. The five-piece included Lewis Evans on flute, percussion and a pocket synth.",
+      "zh": "2018 年 3 月首次演出时，Ellery 唱歌、拉小提琴。五人阵容中的 Lewis Evans 还兼顾长笛、打击乐和口袋合成器。"
+    },
+    "event_year": 2018
+  },
+  {
+    "id": "charlotte-release",
+    "source_id": "quietus-2018",
+    "entity_ids": [
+      "charlotte",
+      "jockstrap",
+      "joni"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "writing",
+    "locator": {
+      "en": "Charlotte / tattoos",
+      "zh": "谈 Charlotte 和文身的段落"
+    },
+    "text": {
+      "en": "Publishing Charlotte gave Ellery the nerve to write more openly. She recalls Joni Mitchell’s comparison between songs and tattoos.",
+      "zh": "发表《Charlotte》让她更敢下笔。谈到如何留下当时的感受，她想起 Joni Mitchell 把歌比作文身。"
+    }
+  },
+  {
+    "id": "hayley-tv",
+    "source_id": "quietus-2018",
+    "entity_ids": [
+      "hayley",
+      "theroux",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "influence",
+    "locator": {
+      "en": "Hayley",
+      "zh": "搜 Hayley"
+    },
+    "text": {
+      "en": "A woman in a Louis Theroux documentary caught Ellery’s ear, especially the way she laughed. Ellery saw the beginnings of Hayley in that encounter on screen.",
+      "zh": "看 Louis Theroux 的纪录片时，片中一位女性的笑声让她印象很深。她从这段荧幕相遇里听出了《Hayley》的故事。"
+    }
+  },
+  {
+    "id": "first-ep",
+    "source_id": "rising-2020",
+    "entity_ids": [
+      "love-key",
+      "jockstrap"
+    ],
+    "voice": "editorial",
+    "relation": "history",
+    "locator": {
+      "en": "Introduction / debut EP",
+      "zh": "导语，搜 debut EP"
+    },
+    "text": {
+      "en": "The songs on the 2018 debut EP Love Is the Key to the City started out as poems. Friends formed a 21-piece string ensemble for the recording.",
+      "zh": "2018 年首张 EP《Love Is the Key to the City》里的歌起初是诗。朋友们组成了 21 人弦乐团参与录音。"
+    },
+    "event_year": 2018
+  },
+  {
+    "id": "hidden-hum",
+    "source_id": "rising-2020",
+    "entity_ids": [
+      "city-hell",
+      "taylor",
+      "jockstrap"
+    ],
+    "voice": "Taylor Skye",
+    "relation": "production",
+    "locator": {
+      "en": "Vocal production / humming",
+      "zh": "人声处理一问，搜 humming"
+    },
+    "text": {
+      "en": "Listen behind the lead on City Hell. Skye says the humming there is his, and that even the amount of reverb carries emotion.",
+      "zh": "仔细听《City Hell》主唱身后的声音。Skye 说那是自己的哼唱，连混响给多少，对他来说都带着感情。"
+    }
+  },
+  {
+    "id": "city-demo",
+    "source_id": "rising-2020",
+    "entity_ids": [
+      "the-city",
+      "jockstrap",
+      "taylor"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "production",
+    "locator": {
+      "en": "The City / first take",
+      "zh": "搜 first take"
+    },
+    "text": {
+      "en": "Ellery sang a poem and found the harmonies within minutes. The opening kept that first take. Skye built the beat-heavy second half.",
+      "zh": "她把诗唱出来，几分钟里和声也跟着出来了。前半段留住了第一次录音，后半段的重拍则交给 Skye。"
+    }
+  },
+  {
+    "id": "concrete-demo",
+    "source_id": "skinny-2022",
+    "entity_ids": [
+      "concrete",
+      "jockstrap",
+      "taylor",
+      "jennifer"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "production",
+    "locator": {
+      "en": "Concrete Over Water / synths",
+      "zh": "搜 Concrete Over Water"
+    },
+    "text": {
+      "en": "Ellery sent over words, harmony and a light pulse. She remembers the tension she heard when Skye returned Concrete Over Water full of synths.",
+      "zh": "Ellery 发去的《Concrete Over Water》只有词、和声和轻轻敲出的节奏。她记得第一次听见 Skye 加满合成器后那种紧张感。"
+    }
+  },
+  {
+    "id": "radio-dial",
+    "source_id": "skinny-2022",
+    "entity_ids": [
+      "greatest",
+      "jennifer",
+      "jockstrap"
+    ],
+    "voice": "editorial",
+    "relation": "influence",
+    "locator": {
+      "en": "Greatest Hits Radio",
+      "zh": "搜 Greatest Hits Radio"
+    },
+    "text": {
+      "en": "Pilley connects Ellery’s discovery of Greatest Hits Radio with the title Greatest Hits on the debut album.",
+      "zh": "Pilley 把她偶然听到的电台 Greatest Hits Radio 和首专里的曲名《Greatest Hits》联系起来。"
+    }
+  },
+  {
+    "id": "alfie-opening",
+    "source_id": "skinny-2022",
+    "entity_ids": [
+      "whats-it",
+      "alfie",
+      "jennifer",
+      "jockstrap"
+    ],
+    "voice": "editorial",
+    "relation": "comparison",
+    "locator": {
+      "en": "Paragraph mentioning Alfie",
+      "zh": "搜 Alfie"
+    },
+    "text": {
+      "en": "Pilley hears a trace of the opening of Alfie in What’s It All About? This is the writer’s listening note.",
+      "zh": "Pilley 在《What’s It All About?》里听出了《Alfie》开头的影子。这是记者的听感。"
+    }
+  },
+  {
+    "id": "wicked-release",
+    "source_id": "skinny-2022",
+    "entity_ids": [
+      "wicked",
+      "jockstrap"
+    ],
+    "voice": "editorial",
+    "relation": "history",
+    "locator": {
+      "en": "Guildhall / Wicked City",
+      "zh": "搜 Wicked City"
+    },
+    "text": {
+      "en": "The duo released the EP Wicked City in 2020.",
+      "zh": "Jockstrap 于 2020 年推出 EP《Wicked City》。"
+    },
+    "event_year": 2020
+  },
+  {
+    "id": "james-blake",
+    "source_id": "fashion-post",
+    "entity_ids": [
+      "james",
+      "taylor",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "influence",
+    "locator": {
+      "en": "Opening answer / James Blake",
+      "zh": "开篇第一问，搜 James Blake"
+    },
+    "text": {
+      "en": "In Skye’s early tracks Ellery liked hearing dub that reminded her of James Blake alongside a 1970s singer-songwriter voice.",
+      "zh": "初听 Skye 的作品时，她喜欢那种让人想到 James Blake 的 dub 元素，旁边却是七十年代唱作人式的歌声。"
+    }
+  },
+  {
+    "id": "five-to-two",
+    "source_id": "fashion-post",
+    "entity_ids": [
+      "jockstrap",
+      "taylor"
+    ],
+    "voice": "Taylor Skye",
+    "relation": "history",
+    "locator": {
+      "en": "Third question / 5人",
+      "zh": "第三问，搜 5人"
+    },
+    "text": {
+      "en": "Skye remembers Jockstrap starting as a five-person live band. As a duo, they gradually did more of the writing together.",
+      "zh": "Skye 回忆，Jockstrap 最初是五人现场乐队。后来成了二人组，两人一起创作的机会也慢慢多起来。"
+    }
+  },
+  {
+    "id": "stage-test",
+    "source_id": "fashion-post",
+    "entity_ids": [
+      "bcnr",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "live",
+    "locator": {
+      "en": "Fourth question / 未完成",
+      "zh": "第四问，搜 未完成"
+    },
+    "text": {
+      "en": "In Ellery’s account, BCNR could take unfinished songs onstage to finish them there. Jockstrap tended to finish the music before playing it live.",
+      "zh": "按 Ellery 当时的说法，BCNR 会特意把还没做完的歌带上台，在演出里收尾。Jockstrap 通常把歌做完才登台。"
+    }
+  },
+  {
+    "id": "note-weird-girl",
+    "source_id": "fashion-post",
+    "entity_ids": [
+      "weird-girl"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "fashion",
+    "locator": {
+      "en": "Personal style / Weird Girl",
+      "zh": "日常穿搭一问，搜 Weird Girl"
+    },
+    "text": {
+      "en": "Talking about a checked top and hair clips, Ellery links the appeal of deliberately mismatched clothes to Japanese fashion and the Weird Girl meme.",
+      "zh": "从格纹上衣聊到发夹，她把故意混搭的趣味和日本时尚、社交媒体上的 Weird Girl 热潮联系起来。"
+    }
+  },
+  {
+    "id": "campaigns",
+    "source_id": "fashion-post",
+    "entity_ids": [
+      "chanel",
+      "dior",
+      "lebon",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "collaboration",
+    "locator": {
+      "en": "Final question / CHANEL",
+      "zh": "末问，搜 CHANEL"
+    },
+    "text": {
+      "en": "Asked about a Chanel campaign using the duo’s music, Ellery recalls that Frank Lebon had introduced them to an earlier project with Dior.",
+      "zh": "谈及 Chanel 广告片采用乐队音乐时，她还提到此前经 Frank Lebon 介绍参与的 Dior 合作。"
+    }
+  },
+  {
+    "id": "acker-ep",
+    "source_id": "another-acker",
+    "entity_ids": [
+      "acker",
+      "blood",
+      "wicked",
+      "bcnr",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "influence",
+    "locator": {
+      "en": "First paragraph of Ellery’s account",
+      "zh": "口述第一段"
+    },
+    "text": {
+      "en": "A BCNR bandmate recommended Kathy Acker’s Blood and Guts in High School. Ellery describes the novel as a major influence on Wicked City.",
+      "zh": "一位 BCNR 队友推荐她读 Kathy Acker 的《Blood and Guts in High School》。她说这本小说深深影响了《Wicked City》。"
+    }
+  },
+  {
+    "id": "forest-dream",
+    "source_id": "another-acker",
+    "entity_ids": [
+      "acker",
+      "blood",
+      "the-city",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "writing",
+    "locator": {
+      "en": "Second paragraph / dream sequence",
+      "zh": "口述第二段，搜 dream sequence"
+    },
+    "text": {
+      "en": "For The City she broke up the words of a forest dream in Acker’s novel. A monster and a beaver share the scene.",
+      "zh": "写《The City》时，她拆开了 Acker 小说里一场梦的文字。那场梦中，一只怪物和一只河狸出现在森林里。"
+    }
+  },
+  {
+    "id": "bait-film",
+    "source_id": "another-acker",
+    "entity_ids": [
+      "bait",
+      "jenkin"
+    ],
+    "voice": "editorial",
+    "relation": "credit",
+    "locator": {
+      "en": "Closing biography / Bait",
+      "zh": "文末人物介绍，搜 Bait"
+    },
+    "text": {
+      "en": "In 2019 Ellery appeared in Bait, Mark Jenkin’s film shot on black-and-white 16 mm stock.",
+      "zh": "Ellery 出演了 Mark Jenkin 用黑白 16 毫米胶片拍摄的电影《Bait》（2019）。"
+    },
+    "event_year": 2019
+  },
+  {
+    "id": "tabi",
+    "source_id": "another-acker",
+    "entity_ids": [
+      "margiela",
+      "howell",
+      "lai",
+      "duddy"
+    ],
+    "voice": "editorial",
+    "relation": "fashion",
+    "locator": {
+      "en": "Opening photographic credit",
+      "zh": "首图的服装及摄影署名"
+    },
+    "text": {
+      "en": "The opening caption credits Annie Lai and stylist Jordan Duddy. A Margaret Howell check blazer is paired with a Maison Margiela dress and Tabi boots.",
+      "zh": "首图由 Annie Lai 摄影、Jordan Duddy 造型。图注列出 Margaret Howell 格纹西装、Maison Margiela 连衣裙和 Tabi 靴。"
+    }
+  },
+  {
+    "id": "no-jam",
+    "source_id": "list-2023",
+    "entity_ids": [
+      "jockstrap",
+      "taylor",
+      "jennifer"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "production",
+    "locator": {
+      "en": "Paragraph on arranging for live shows",
+      "zh": "搜 arrange it for live"
+    },
+    "text": {
+      "en": "She describes concentrated sessions in one of their rooms, with live arrangements coming after the music is made.",
+      "zh": "她说两人会在其中一人的房间里专心做音乐，完成之后才另做现场编排。"
+    }
+  },
+  {
+    "id": "festival-2021",
+    "source_id": "list-2023",
+    "entity_ids": [
+      "bcnr",
+      "edinburgh"
+    ],
+    "voice": "editorial",
+    "relation": "live",
+    "locator": {
+      "en": "Opening / Edinburgh International Festival",
+      "zh": "导语，搜 Edinburgh International Festival"
+    },
+    "text": {
+      "en": "Shepherd notes BCNR’s appearance at the 2021 Edinburgh International Festival.",
+      "zh": "Shepherd 提到 BCNR 参加了 2021 年爱丁堡国际艺术节。"
+    },
+    "event_year": 2021
+  },
+  {
+    "id": "editing",
+    "source_id": "gq-2023",
+    "entity_ids": [
+      "jockstrap",
+      "taylor"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "production",
+    "locator": {
+      "en": "Question on songwriting roles",
+      "zh": "搜 songwriting process"
+    },
+    "text": {
+      "en": "One writes something, the other answers, then they edit together. Ellery says they began the album without a target sound.",
+      "zh": "一人先写，另一人回应，最后坐下来一起剪辑。她说做这张专辑时，两人没预先想好要做成什么声音。"
+    }
+  },
+  {
+    "id": "shared-songs",
+    "source_id": "gq-2023",
+    "entity_ids": [
+      "borderline",
+      "madonna",
+      "little-green",
+      "joni",
+      "james",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "influence",
+    "locator": {
+      "en": "Songwriters / Borderline",
+      "zh": "搜 Borderline"
+    },
+    "text": {
+      "en": "Ellery singles out Madonna’s Borderline and Joni Mitchell’s Little Green, then recalls a shared enthusiasm for electronic musicians including James Blake.",
+      "zh": "她点名 Madonna 的《Borderline》和 Joni Mitchell 的《Little Green》，又提起两人共同喜欢的电子音乐人，其中就有 James Blake。"
+    }
+  },
+  {
+    "id": "note-wembley",
+    "source_id": "gq-2023",
+    "entity_ids": [
+      "jockstrap",
+      "blur",
+      "wembley"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "live",
+    "locator": {
+      "en": "Wembley question and introduction",
+      "zh": "导语及温布利一问"
+    },
+    "text": {
+      "en": "Looking back on opening for Blur at Wembley in 2023, Ellery remembers enjoying the sheer scale of the show.",
+      "zh": "回想 2023 年 Jockstrap 在温布利为 Blur 暖场，Ellery 说场面大得惊人，自己也很享受。"
+    },
+    "event_year": 2023,
+    "reference": "https://www.wembleystadium.com/news/2023/06/29/11/48/Blur-all-you-need-to-know"
+  },
+  {
+    "id": "bcnr-start",
+    "source_id": "pitchfork-bcnr",
+    "entity_ids": [
+      "bcnr",
+      "windmill"
+    ],
+    "voice": "editorial",
+    "relation": "history",
+    "locator": {
+      "en": "Introduction / To recap",
+      "zh": "导语，搜 To recap"
+    },
+    "text": {
+      "en": "Cohen dates BCNR’s beginnings to 2018 and traces the band’s emergence to the scene around the Windmill.",
+      "zh": "Cohen 把 BCNR 的起点追溯到 2018 年，也写到 Windmill 周围的音乐场景。"
+    },
+    "event_year": 2018
+  },
+  {
+    "id": "note-bush-hall",
+    "source_id": "pitchfork-bcnr",
+    "entity_ids": [
+      "bcnr",
+      "bush-hall"
+    ],
+    "voice": "editorial",
+    "relation": "live",
+    "locator": {
+      "en": "Introduction / concert film",
+      "zh": "导语，搜 concert film"
+    },
+    "text": {
+      "en": "In 2023 BCNR released Live at Bush Hall as a concert film and album.",
+      "zh": "2023 年，BCNR 以演出电影和专辑两种形式发行《Live at Bush Hall》。"
+    },
+    "event_year": 2023
+  },
+  {
+    "id": "three-voices",
+    "source_id": "pitchfork-bcnr",
+    "entity_ids": [
+      "bcnr",
+      "forever",
+      "tyler",
+      "may"
+    ],
+    "voice": "editorial",
+    "relation": "credit",
+    "locator": {
+      "en": "Introduction / healthy competition",
+      "zh": "导语，搜 healthy competition"
+    },
+    "text": {
+      "en": "Ellery, Tyler Hyde and May Kershaw share lead vocals on Forever Howlong. Ellery describes a friendly rivalry among them.",
+      "zh": "《Forever Howlong》由 Ellery、Tyler Hyde 和 May Kershaw 分担主唱。Ellery 觉得三人之间有一种良性竞争。"
+    }
+  },
+  {
+    "id": "besties-opener",
+    "source_id": "pitchfork-bcnr",
+    "entity_ids": [
+      "besties",
+      "bcnr",
+      "forever",
+      "luke"
+    ],
+    "voice": "Luke Mark",
+    "relation": "production",
+    "locator": {
+      "en": "Why Besties? / Mark",
+      "zh": "为何首推 Besties 一问，Mark 的回答"
+    },
+    "text": {
+      "en": "Luke Mark explains how the stereo placement lets you pick out each voice in Besties. That made it a useful introduction to the album.",
+      "zh": "Luke Mark 解释，《Besties》用声像把几条人声分开，每个人都听得清楚。这也是它适合作为专辑第一支单曲的原因。"
+    }
+  },
+  {
+    "id": "debut-album",
+    "source_id": "guardian-2025",
+    "entity_ids": [
+      "jennifer",
+      "jockstrap",
+      "taylor"
+    ],
+    "voice": "editorial",
+    "relation": "history",
+    "locator": {
+      "en": "Introduction / 2022",
+      "zh": "导语，搜 2022"
+    },
+    "text": {
+      "en": "Jockstrap’s 2022 debut album I Love You Jennifer B earned a Mercury Prize nomination.",
+      "zh": "Jockstrap 的首张专辑《I Love You Jennifer B》发行于 2022 年，后来获水星奖提名。"
+    },
+    "event_year": 2022
+  },
+  {
+    "id": "video-essay",
+    "source_id": "guardian-2025",
+    "entity_ids": [
+      "contra"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "1 / YouTube",
+      "zh": "第 1 节 YouTube"
+    },
+    "text": {
+      "en": "Her first encounter with Natalie Wynn’s ContraPoints turned into three video essays in a row. She admires their theatricality.",
+      "zh": "她初看 Natalie Wynn 的 ContraPoints 就一口气连看三支，尤其喜欢其中夸张的戏剧感。"
+    }
+  },
+  {
+    "id": "shore-film",
+    "source_id": "guardian-2025",
+    "entity_ids": [
+      "munch",
+      "shore",
+      "seal",
+      "bergman"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "comparison",
+    "locator": {
+      "en": "2 / Art",
+      "zh": "第 2 节 Art"
+    },
+    "text": {
+      "en": "Munch’s Two Women on the Shore brought Bergman’s The Seventh Seal to mind for Ellery.",
+      "zh": "蒙克的《Two Women on the Shore》让她想到了伯格曼的《第七封印》。"
+    }
+  },
+  {
+    "id": "podcast",
+    "source_id": "guardian-2025",
+    "entity_ids": [
+      "life-of-bi"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "3 / Podcast",
+      "zh": "第 3 节 Podcast"
+    },
+    "text": {
+      "en": "She likes the intimacy of Life of Bi and how its hosts open conversations about bisexuality and faith.",
+      "zh": "她喜欢《Life of Bi》两位主持人带来的亲近感，以及她们谈论双性恋和信仰的方式。"
+    }
+  },
+  {
+    "id": "rebel-life",
+    "source_id": "guardian-2025",
+    "entity_ids": [
+      "madonna",
+      "rebel",
+      "gabriel"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "4 / Book",
+      "zh": "第 4 节 Book"
+    },
+    "text": {
+      "en": "Mary Gabriel’s Madonna biography stands out for its attention to activism and artistic autonomy.",
+      "zh": "她读 Mary Gabriel 写的 Madonna 传记，特别提到书中关于社会行动和创作自主权的细节。"
+    }
+  },
+  {
+    "id": "coel-tv",
+    "source_id": "guardian-2025",
+    "entity_ids": [
+      "coel",
+      "destroy"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "6 / TV",
+      "zh": "第 6 节 TV"
+    },
+    "text": {
+      "en": "She singles out Michaela Coel’s I May Destroy You for its music, performances and comic timing.",
+      "zh": "谈到 Michaela Coel 的《我可以毁掉你》，她尤其喜欢配乐、表演和喜剧节奏。"
+    }
+  },
+  {
+    "id": "vote",
+    "source_id": "creative-independent",
+    "entity_ids": [
+      "bcnr",
+      "jockstrap",
+      "taylor"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "collaboration",
+    "locator": {
+      "en": "Second question / vote",
+      "zh": "第二问，搜 vote"
+    },
+    "text": {
+      "en": "BCNR can vote. With just two people in Jockstrap, Ellery and Skye keep trying variations until both want to go ahead.",
+      "zh": "BCNR 能投票。Jockstrap 只有两个人，意见不同就得继续试，直到找到两个人都想往下做的东西。"
+    }
+  },
+  {
+    "id": "first-writing",
+    "source_id": "creative-independent",
+    "entity_ids": [
+      "guildhall",
+      "taylor",
+      "jockstrap"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "writing",
+    "locator": {
+      "en": "Question about meeting Taylor",
+      "zh": "搜 If you hadn’t met Taylor"
+    },
+    "text": {
+      "en": "She traces the impulse to write songs to hearing fellow students put songwriting and electronics together at Guildhall.",
+      "zh": "她把真正想要写歌的冲动追溯到 Guildhall。在那里，她听到了同学怎样把歌曲和电子音乐做在一起。"
+    }
+  },
+  {
+    "id": "moving",
+    "source_id": "creative-independent",
+    "entity_ids": [
+      "jockstrap",
+      "taylor"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "live",
+    "locator": {
+      "en": "Touring / microphone",
+      "zh": "搜 microphone"
+    },
+    "text": {
+      "en": "Ellery remembers barely moving behind the mic at first. Repeated tours gave her room to move and engage the audience.",
+      "zh": "她记得刚开始几乎钉在麦克风后面。随着一轮轮巡演，她渐渐在台上走动起来，和观众有了交流。"
+    }
+  },
+  {
+    "id": "two-worlds",
+    "source_id": "steenz",
+    "entity_ids": [
+      "bcnr",
+      "violin"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "history",
+    "locator": {
+      "en": "Teenage years / Two Different Worlds",
+      "zh": "少年时期，搜 Two Different Worlds"
+    },
+    "text": {
+      "en": "As a teenager she enjoyed both playing classical violin and going out to dance at raves.",
+      "zh": "十几岁时，她一边练古典小提琴，一边去锐舞派对跳舞。两边她都喜欢。"
+    }
+  },
+  {
+    "id": "windmill-scene",
+    "source_id": "steenz",
+    "entity_ids": [
+      "windmill",
+      "bcnr"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "live",
+    "locator": {
+      "en": "Windmill / Tim Perry",
+      "zh": "Windmill 一节，搜 Tim Perry"
+    },
+    "text": {
+      "en": "Remembering the group that preceded BCNR, she describes four-band nights and a booker willing to take a chance on acts with no recordings.",
+      "zh": "回忆 BCNR 前身乐队在 Windmill 演出的日子，她记得一晚常有四支乐队，连没录过音的新人也有上台的机会。"
+    }
+  },
+  {
+    "id": "beatles-pick",
+    "source_id": "steenz",
+    "entity_ids": [
+      "beatles",
+      "pepper",
+      "bcnr"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "The Beatles / Sgt. Pepper",
+      "zh": "搜 Sgt. Pepper"
+    },
+    "text": {
+      "en": "Asked to choose a Beatles album, Ellery picks Sgt. Pepper’s Lonely Hearts Club Band.",
+      "zh": "被问到最喜欢披头士哪张专辑时，她选了《Sgt. Pepper’s Lonely Hearts Club Band》。"
+    }
+  },
+  {
+    "id": "pick-heaven",
+    "source_id": "steenz",
+    "entity_ids": [
+      "heaven",
+      "cocteau"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "Final answer / Cocteau Twins",
+      "zh": "末问，搜 Cocteau Twins"
+    },
+    "text": {
+      "en": "She wishes she had heard this music as a teenager. Steenz prints “Heaven to Las Vegas”. The official title uses “or” for both track and LP. The interview leaves the format open.",
+      "zh": "她真希望十几岁就听到这段音乐。Steenz 写作 Heaven to Las Vegas。官方曲名和专辑名都用 or，采访没明确她指哪一种。"
+    }
+  },
+  {
+    "id": "pick-laughing-stock",
+    "source_id": "steenz",
+    "entity_ids": [
+      "laughing-stock",
+      "talk-talk"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "Final answer / Talk Talk",
+      "zh": "末问，搜 Talk Talk"
+    },
+    "text": {
+      "en": "She remembers the tree in the middle of the cover before the title. A quick search on her phone brings back Laughing Stock.",
+      "zh": "她先想起封面正中有一棵树，拿手机查了一下，才想起名字叫《Laughing Stock》。"
+    }
+  },
+  {
+    "id": "pick-blonde",
+    "source_id": "steenz",
+    "entity_ids": [
+      "blonde",
+      "frank"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "Final answer / Frank Ocean",
+      "zh": "末问，搜 Frank Ocean"
+    },
+    "text": {
+      "en": "Even if most readers already know it, she still wants to name Blonde as a record she loves.",
+      "zh": "她猜大家大概都听过了，还是要把自己很喜欢的《Blonde》也算进去。"
+    }
+  },
+  {
+    "id": "pick-masters",
+    "source_id": "steenz",
+    "entity_ids": [
+      "masters",
+      "saya"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "Final answer / 19 MASTERS",
+      "zh": "末问，搜 19 MASTERS"
+    },
+    "text": {
+      "en": "She admires the artistry of 19 MASTERS. Steenz prints “Saya Grey”. The artist’s own page spells it Gray.",
+      "zh": "她赞赏《19 MASTERS》的艺术性。Steenz 写作 Saya Grey，艺人自己的页面使用 Gray。"
+    }
+  },
+  {
+    "id": "pick-norman",
+    "source_id": "steenz",
+    "entity_ids": [
+      "norman",
+      "lana"
+    ],
+    "voice": "Georgia Ellery",
+    "relation": "pick",
+    "locator": {
+      "en": "Final answer / Lana Del Rey",
+      "zh": "末问，搜 Lana Del Rey"
+    },
+    "text": {
+      "en": "She closes the list for teenage listeners with Norman Fucking Rockwell!",
+      "zh": "给十几岁读者的这串推荐，最后落在 Lana Del Rey 的《Norman Fucking Rockwell!》上。"
+    }
+  }
+]

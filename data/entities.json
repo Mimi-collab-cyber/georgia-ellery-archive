@@ -1,0 +1,404 @@
+[
+  {
+    "id": "cocteau",
+    "name": "Cocteau Twins",
+    "type": "artist",
+    "aliases": []
+  },
+  {
+    "id": "talk-talk",
+    "name": "Talk Talk",
+    "type": "artist",
+    "aliases": []
+  },
+  {
+    "id": "frank",
+    "name": "Frank Ocean",
+    "type": "artist",
+    "aliases": []
+  },
+  {
+    "id": "saya",
+    "name": "Saya Gray",
+    "type": "artist",
+    "aliases": [
+      "Saya Grey"
+    ]
+  },
+  {
+    "id": "lana",
+    "name": "Lana Del Rey",
+    "type": "artist",
+    "aliases": []
+  },
+  {
+    "id": "jockstrap",
+    "name": "Jockstrap",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "bcnr",
+    "name": "Black Country, New Road",
+    "aliases": [
+      "BCNR",
+      "BC, NR",
+      "ブラック・カントリー・ニューロード"
+    ],
+    "type": "artist"
+  },
+  {
+    "id": "taylor",
+    "name": "Taylor Skye",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "lewis",
+    "name": "Lewis Evans",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "joni",
+    "name": "Joni Mitchell",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "theroux",
+    "name": "Louis Theroux",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "james",
+    "name": "James Blake",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "acker",
+    "name": "Kathy Acker",
+    "aliases": [
+      "凯西·阿克"
+    ],
+    "type": "artist"
+  },
+  {
+    "id": "jenkin",
+    "name": "Mark Jenkin",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "lebon",
+    "name": "Frank Lebon",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "lai",
+    "name": "Annie Lai",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "duddy",
+    "name": "Jordan Duddy",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "madonna",
+    "name": "Madonna",
+    "aliases": [
+      "麦当娜"
+    ],
+    "type": "artist"
+  },
+  {
+    "id": "blur",
+    "name": "Blur",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "tyler",
+    "name": "Tyler Hyde",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "may",
+    "name": "May Kershaw",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "luke",
+    "name": "Luke Mark",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "contra",
+    "name": "ContraPoints",
+    "aliases": [
+      "Natalie Wynn"
+    ],
+    "type": "artist"
+  },
+  {
+    "id": "munch",
+    "name": "Edvard Munch",
+    "aliases": [
+      "蒙克"
+    ],
+    "type": "artist"
+  },
+  {
+    "id": "bergman",
+    "name": "Ingmar Bergman",
+    "aliases": [
+      "伯格曼"
+    ],
+    "type": "artist"
+  },
+  {
+    "id": "gabriel",
+    "name": "Mary Gabriel",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "coel",
+    "name": "Michaela Coel",
+    "aliases": [],
+    "type": "artist"
+  },
+  {
+    "id": "beatles",
+    "name": "The Beatles",
+    "aliases": [
+      "披头士"
+    ],
+    "type": "artist"
+  },
+  {
+    "id": "charlotte",
+    "name": "Charlotte",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "hayley",
+    "name": "Hayley",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "city-hell",
+    "name": "City Hell",
+    "aliases": [
+      "cityhell"
+    ],
+    "type": "track"
+  },
+  {
+    "id": "the-city",
+    "name": "The City",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "concrete",
+    "name": "Concrete Over Water",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "greatest",
+    "name": "Greatest Hits",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "whats-it",
+    "name": "What’s It All About?",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "alfie",
+    "name": "Alfie",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "borderline",
+    "name": "Borderline",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "little-green",
+    "name": "Little Green",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "besties",
+    "name": "Besties",
+    "aliases": [],
+    "type": "track"
+  },
+  {
+    "id": "love-key",
+    "name": "Love Is the Key to the City",
+    "aliases": [],
+    "type": "ep"
+  },
+  {
+    "id": "wicked",
+    "name": "Wicked City",
+    "aliases": [],
+    "type": "ep"
+  },
+  {
+    "id": "jennifer",
+    "name": "I Love You Jennifer B",
+    "aliases": [],
+    "type": "album"
+  },
+  {
+    "id": "forever",
+    "name": "Forever Howlong",
+    "aliases": [],
+    "type": "album"
+  },
+  {
+    "id": "pepper",
+    "name": "Sgt. Pepper’s Lonely Hearts Club Band",
+    "aliases": [],
+    "type": "album"
+  },
+  {
+    "id": "bait",
+    "name": "Bait",
+    "aliases": [],
+    "type": "film"
+  },
+  {
+    "id": "seal",
+    "name": "The Seventh Seal",
+    "aliases": [
+      "第七封印"
+    ],
+    "type": "film"
+  },
+  {
+    "id": "bush-hall",
+    "name": "Live at Bush Hall",
+    "aliases": [],
+    "type": "film"
+  },
+  {
+    "id": "blood",
+    "name": "Blood and Guts in High School",
+    "aliases": [],
+    "type": "book"
+  },
+  {
+    "id": "rebel",
+    "name": "Madonna: A Rebel Life",
+    "aliases": [],
+    "type": "book"
+  },
+  {
+    "id": "shore",
+    "name": "Two Women on the Shore",
+    "aliases": [],
+    "type": "art"
+  },
+  {
+    "id": "windmill",
+    "name": "The Windmill",
+    "aliases": [
+      "Brixton"
+    ],
+    "type": "place"
+  },
+  {
+    "id": "guildhall",
+    "name": "Guildhall School of Music & Drama",
+    "aliases": [],
+    "type": "place"
+  },
+  {
+    "id": "edinburgh",
+    "name": "Edinburgh International Festival",
+    "aliases": [],
+    "type": "place"
+  },
+  {
+    "id": "wembley",
+    "name": "Wembley Stadium",
+    "aliases": [],
+    "type": "place"
+  },
+  {
+    "id": "weird-girl",
+    "name": "Weird Girl",
+    "aliases": [],
+    "type": "fashion"
+  },
+  {
+    "id": "chanel",
+    "name": "Chanel",
+    "aliases": [],
+    "type": "fashion"
+  },
+  {
+    "id": "dior",
+    "name": "Dior",
+    "aliases": [],
+    "type": "fashion"
+  },
+  {
+    "id": "margiela",
+    "name": "Maison Margiela",
+    "aliases": [
+      "Tabi"
+    ],
+    "type": "fashion"
+  },
+  {
+    "id": "howell",
+    "name": "Margaret Howell",
+    "aliases": [],
+    "type": "fashion"
+  },
+  {
+    "id": "destroy",
+    "name": "I May Destroy You",
+    "aliases": [
+      "我可以毁掉你"
+    ],
+    "type": "series"
+  },
+  {
+    "id": "life-of-bi",
+    "name": "Life of Bi",
+    "aliases": [],
+    "type": "series"
+  },
+  {
+    "id": "violin",
+    "name": "Violin",
+    "aliases": [
+      "小提琴"
+    ],
+    "type": "instrument"
+  }
+]
