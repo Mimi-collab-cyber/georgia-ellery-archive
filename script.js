@@ -1,0 +1,9 @@
+const search=document.querySelector('#search');
+const interviews=document.querySelector('#interview-list');
+const albums=document.querySelector('#album-list');
+const node=(tag,text,cls)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;};
+function link(label,url){const a=node('a',label);const u=new URL(url,location.href);if(u.protocol==='https:'||u.protocol==='http:')a.href=u.href;return a;}
+function renderInterviews(data){const q=search.value.trim().toLowerCase();interviews.replaceChildren();const filtered=data.filter(x=>JSON.stringify(x).toLowerCase().includes(q));if(!filtered.length)interviews.append(node('p','No matching interviews.'));for(const x of filtered){const a=node('article');a.id=x.id;a.append(node('p',x.year+' / '+x.publisher+' / '+x.status,'meta'),node('h3',x.title),node('p',x.note),link('Original article ↗',x.url));interviews.append(a);}}
+function renderAlbums(data,sources){albums.replaceChildren();for(const x of data){const a=node('article');a.append(node('p',x.year+' / '+x.artist,'meta'),node('h3',x.title),node('p',x.note),link('Find on Spotify ↗','https://open.spotify.com/search/'+encodeURIComponent(x.artist+' '+x.title)));const source=sources.find(s=>s.id===x.source_id);if(source){const p=node('p');p.append(link('Source lead: '+source.publisher,'#'+source.id));a.append(p);}albums.append(a);}}
+async function load(){try{const responses=await Promise.all(['data/interviews.json','data/albums.json'].map(path=>fetch(path)));if(responses.some(r=>!r.ok))throw Error('Data unavailable');const [i,a]=await Promise.all(responses.map(r=>r.json()));renderInterviews(i);renderAlbums(a,i);search.addEventListener('input',()=>renderInterviews(i));}catch(e){interviews.textContent='Archive data could not load. Please try again.';albums.textContent='Listening room data could not load.';}}
+load();
