@@ -267,7 +267,7 @@
     }
   },
   {
-    "id": "weird-girl",
+    "id": "note-weird-girl",
     "source_id": "fashion-post",
     "entity_ids": [
       "weird-girl"
@@ -462,7 +462,7 @@
     }
   },
   {
-    "id": "wembley",
+    "id": "note-wembley",
     "source_id": "gq-2023",
     "entity_ids": [
       "jockstrap",
@@ -502,7 +502,7 @@
     "event_year": 2018
   },
   {
-    "id": "bush-hall",
+    "id": "note-bush-hall",
     "source_id": "pitchfork-bcnr",
     "entity_ids": [
       "bcnr",
